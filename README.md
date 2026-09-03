@@ -9,6 +9,7 @@ Record your driving sessions, keep your telemetry locally, query your lap histor
 [**Record with SimTelemetry**](https://simtelemetry.site) · [Documentation](#documentation) · [Examples](#examples) · [Contributing](#contributing)
 
 <br />
+<br />
 
 [![Website](https://img.shields.io/badge/Website-simtelemetry.site-blue)](https://simtelemetry.site)
 ![Status](https://img.shields.io/badge/status-early%20development-orange)
